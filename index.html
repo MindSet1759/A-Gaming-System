@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1> Number Guessing Game</h1>
+
+    <div class="info">
+      <p>Level: <span id="level">1</span></p>
+      <p>Score: <span id="score">0</span></p>
+      <p>High Score: <span id="highScore">0</span></p>
+      <p>Lives: <span id="lives">5</span></p>
+    </div>
+
+    <p id="message">Guess a number!</p>
+
+    <input 
+      type="number" 
+      id="guessInput" 
+      placeholder="Enter your guess"
+      autofocus
+    />
+
+    <div class="buttons">
+      <button id="guessBtn">Guess</button>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+
+  <div id="gameOverScreen" class="hidden">
+    <h2>Game Over</h2>
+    <p>Final Score: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
